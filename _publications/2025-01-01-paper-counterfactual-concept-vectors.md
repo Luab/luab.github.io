@@ -3,6 +3,7 @@ title: "Towards generating more interpretable counterfactuals via concept vector
 collection: publications
 permalink: /publication/2025-01-01-paper-counterfactual-concept-vectors
 date: 2025-01-01
-venue: '2025'
+category: books
+venue: 'Communications in Computer and Information Science'
 ---
 B Maksudov, K Curran, A Mileo

@@ -23,6 +23,9 @@ each other, forming clusters. Finally, we proposed several ways
 of possible future research that, as we believe, will improve the
 results achieved in this field so far.'
 date: 2020-11-01
+category: conferences
 venue: '2020 NIR Innopolis'
-paperurl: 'http://luab.github.io/files/astro_nodule.pdf'
+paperurl: 'https://doi.org/10.1109/nir50484.2020.9290235'
 ---
+
+[Paper (IEEE)](https://doi.org/10.1109/nir50484.2020.9290235)
