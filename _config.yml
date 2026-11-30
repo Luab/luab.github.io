@@ -21,6 +21,7 @@ repository               : "luab/luab.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
+  avatar_viewbox   : "4 80 368 368" # left, top, width, height in source pixels
   name             : "Bulat Maksudov"
   pronouns         :
   bio              : "29 y.o. PhD Researcher at DCU. Passionate about Explainable Medical AI."

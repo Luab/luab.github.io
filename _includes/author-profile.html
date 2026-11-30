@@ -7,10 +7,16 @@
 <div itemscope itemtype="http://schema.org/Person">
 
   <div class="author__avatar">
-    {% if author.avatar contains "://" %}
-    	<img src="{{ author.avatar }}" alt="{{ author.name }}"  fetchpriority="high" />
+    {% assign avatar_url = author.avatar %}
+    {% unless avatar_url contains "://" %}
+      {% assign avatar_url = avatar_url | prepend: "/images/" | prepend: base_path %}
+    {% endunless %}
+    {% if author.avatar_viewbox %}
+      <svg class="author__avatar" width="175" viewBox="{{ author.avatar_viewbox }}" role="img" aria-label="{{ author.name | escape }}">
+        <image href="{{ avatar_url }}" />
+      </svg>
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" />
+      <img src="{{ avatar_url }}"{% unless author.avatar contains "://" %} class="author__avatar"{% endunless %} alt="{{ author.name | escape }}" fetchpriority="high" />
     {% endif %}
   </div>
 
